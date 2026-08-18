@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaming-community-intelligence"
+version = "0.1.0"
+description = "Databricks sentiment analytics and privacy-conscious community persona research."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26,<3",
+  "scikit-learn>=1.5,<2",
+]
+
+[project.optional-dependencies]
+ml = [
+  "datasets>=2.20,<4",
+  "mlflow>=2.14,<4",
+  "pandas>=2.2,<3",
+  "torch>=2.3,<3",
+  "transformers>=4.42,<6",
+]
+databricks = ["pyspark>=3.5,<5"]
+dev = ["pytest>=8,<10", "ruff>=0.6,<1"]
+
+[project.scripts]
+community-intelligence-demo = "community_intelligence.local_demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+community_intelligence = ["sample_data/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,33 @@
+message_id,user_id,channel,text,timestamp,topic,sentiment,game,role,xp,rank
+m001,u01,general,"The new map is awesome, routes feel clean",2026-06-01T10:00:00Z,new-map,Positive,Arena,member,120,5
+m002,u01,general,Love the shortcuts near the center,2026-06-02T10:00:00Z,new-map,Positive,Arena,member,125,5
+m003,u01,feedback,Spawn points are better after the patch,2026-06-03T10:00:00Z,new-map,Positive,Arena,member,130,6
+m004,u01,feedback,Would be fun to add a night version,2026-06-04T10:00:00Z,new-map,Positive,Arena,member,132,6
+m005,u02,general,Map looks great but one corner has lag,2026-06-01T11:00:00Z,new-map,Neutral,Arena,member,95,4
+m006,u02,support,I get stuck near the bridge,2026-06-02T11:00:00Z,new-map,Negative,Arena,member,98,4
+m007,u02,support,The latest fix helped a lot,2026-06-03T11:00:00Z,new-map,Positive,Arena,member,100,4
+m008,u02,feedback,Please keep the current layout,2026-06-04T11:00:00Z,new-map,Neutral,Arena,member,102,4
+m009,u03,mobile,The mobile app is smooth now,2026-06-01T12:00:00Z,mobile-app,Positive,Puzzle,member,80,3
+m010,u03,mobile,Notifications are actually helpful,2026-06-02T12:00:00Z,mobile-app,Positive,Puzzle,member,84,3
+m011,u03,feedback,Dark mode would be nice,2026-06-03T12:00:00Z,mobile-app,Neutral,Puzzle,member,86,3
+m012,u03,mobile,Login is much better than last week,2026-06-04T12:00:00Z,mobile-app,Positive,Puzzle,member,90,4
+m013,u04,mobile,The app crashed twice after update,2026-06-01T13:00:00Z,mobile-app,Negative,Puzzle,member,150,7
+m014,u04,support,Still stuck on the loading screen,2026-06-02T13:00:00Z,mobile-app,Negative,Puzzle,member,152,7
+m015,u04,support,Support workaround fixed it,2026-06-03T13:00:00Z,mobile-app,Positive,Puzzle,member,155,7
+m016,u04,feedback,Please add a status page for outages,2026-06-04T13:00:00Z,mobile-app,Neutral,Puzzle,member,158,7
+m017,u05,competitive,Tournament format is fun and fast,2026-06-01T14:00:00Z,tournaments,Positive,Arena,veteran,300,12
+m018,u05,competitive,Love the short rounds,2026-06-02T14:00:00Z,tournaments,Positive,Arena,veteran,305,12
+m019,u05,feedback,Leaderboard tie rules are confusing,2026-06-03T14:00:00Z,tournaments,Negative,Arena,veteran,310,12
+m020,u05,competitive,Good fix on the bracket view,2026-06-04T14:00:00Z,tournaments,Positive,Arena,veteran,315,13
+m021,u06,competitive,Matchmaking feels slow at night,2026-06-01T15:00:00Z,matchmaking,Negative,Arena,member,210,9
+m022,u06,feedback,Teams are uneven too often,2026-06-02T15:00:00Z,matchmaking,Negative,Arena,member,214,9
+m023,u06,competitive,Today was better after the patch,2026-06-03T15:00:00Z,matchmaking,Positive,Arena,member,218,9
+m024,u06,feedback,Show estimated queue time please,2026-06-04T15:00:00Z,matchmaking,Neutral,Arena,member,220,9
+m025,u07,general,New player guide is helpful,2026-06-01T16:00:00Z,onboarding,Positive,Quest,newcomer,30,1
+m026,u07,support,The inventory screen is confusing,2026-06-02T16:00:00Z,onboarding,Negative,Quest,newcomer,35,1
+m027,u07,general,I found the tutorial after asking chat,2026-06-03T16:00:00Z,onboarding,Neutral,Quest,newcomer,40,2
+m028,u07,feedback,A checklist would be nice,2026-06-04T16:00:00Z,onboarding,Neutral,Quest,newcomer,44,2
+m029,u08,general,I like helping new players with quests,2026-06-01T17:00:00Z,onboarding,Positive,Quest,moderator,500,20
+m030,u08,support,Pinned answers would be helpful,2026-06-02T17:00:00Z,onboarding,Positive,Quest,moderator,505,20
+m031,u08,feedback,The same question comes up every day,2026-06-03T17:00:00Z,onboarding,Neutral,Quest,moderator,510,20
+m032,u08,general,Community guide looks great,2026-06-04T17:00:00Z,onboarding,Positive,Quest,moderator,515,21
